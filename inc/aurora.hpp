@@ -120,7 +120,7 @@ namespace aurora{
 
             union {
                 std::uint64_t data;
-                fields fields;
+                fields f;
             };
     };
 }
