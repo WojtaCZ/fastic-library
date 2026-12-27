@@ -91,36 +91,36 @@ namespace aurora{
                 bool nr : 1;
                 bool cb : 1;
                 bool cc : 1;
-                btf btf : 8;
+                btf b : 8;
             };
 
             struct nfc {
                 std::uint64_t raw_ : 47;
                 bool xoff : 1;
                 std::uint8_t pause : 8;
-                btf btf : 8;
+                btf b : 8;
             };
 
             struct ufc {
                 std::uint64_t data : 48;
                 std::uint8_t size : 8;
-                btf btf : 8;
+                btf b : 8;
             };
 
             struct separator7 {
                 std::uint64_t data : 56;
-                btf btf : 8;
+                btf b : 8;
             };
 
             struct separator {
                 std::uint64_t data : 48;
                 std::uint8_t size : 8;
-                btf btf : 8;
+                btf b : 8;
             };
 
             struct generic {
                 std::uint64_t data : 56;
-                btf btf : 8;
+                btf b : 8;
             };
 
             union fields {
@@ -140,7 +140,7 @@ namespace aurora{
 
             union {
                 std::uint64_t data;
-                fields fields;
+                fields f;
             };
     };
 }
